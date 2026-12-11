@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.5](https://github.com/compliance-framework/plugin-aws-ecr/compare/v0.1.4...v0.1.5) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#47](https://github.com/compliance-framework/plugin-aws-ecr/issues/47)) ([7f62c8b](https://github.com/compliance-framework/plugin-aws-ecr/commit/7f62c8bd46d9dedb27a3efda7052dd3f2fa51ced))
+* **deps:** update aws-sdk-go-v2 monorepo ([#52](https://github.com/compliance-framework/plugin-aws-ecr/issues/52)) ([d964099](https://github.com/compliance-framework/plugin-aws-ecr/commit/d964099c9ce87e15bdec4f386d0ed5d0e3697fc3))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/ecr to v1.70.0 ([#49](https://github.com/compliance-framework/plugin-aws-ecr/issues/49)) ([2c7dcb6](https://github.com/compliance-framework/plugin-aws-ecr/commit/2c7dcb66dea573cbe1fab25a326be4dd7dc4e494))
+* **deps:** update security fixes (gomod) [security] ([#51](https://github.com/compliance-framework/plugin-aws-ecr/issues/51)) ([f87c905](https://github.com/compliance-framework/plugin-aws-ecr/commit/f87c90537d1af7e6c9a10d401acc31e28f86c151))
+
 ## [0.1.4](https://github.com/compliance-framework/plugin-aws-ecr/compare/v0.1.3...v0.1.4) (2026-12-02)
 
 
